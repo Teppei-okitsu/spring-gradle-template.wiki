@@ -69,7 +69,7 @@ $ tree
 #### 実際のコマンド (cleanとbuildとrunというタスクを実行したい場合)
 ``$ ./gradlew clean build run``
 
-# 余談warを作るには？(https://www.tuyano.com/index3?id=5734183724908544)
+# 余談warを作るには？
 
 　先程の ./gradlew initで作られた雛形に「resource」「webapp」「java」などのフォルダ、「Javaのソースコード」「JSPファイル」などのファイルを用意します。
 　
