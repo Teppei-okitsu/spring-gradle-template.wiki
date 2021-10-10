@@ -80,9 +80,12 @@ $ tree
 　・javaフォルダにサーブレットなどのファイルを用意する
 
 　build.gradleに使用プラグイン(warやgetty)を記載する
+
 　```
 　　apply plugin: 'java'
+
 　　apply plugin: 'war'
+
 　　apply plugin: 'gretty'
 　```
 　
