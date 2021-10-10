@@ -71,10 +71,13 @@ $ tree
 
 # 余談 (warを作るには？)
 
-　先程の ./gradlew initで作られた雛形に「resource」「webapp」「java」などのフォルダ、「Javaのソースコード」「JSPファイル」などのファイルを用意します。
-　
+　先程の ./gradlew initで作られた雛形に「resource」「webapp」「java」などのフォルダ
+
+「Javaのソースコード」「JSPファイル」などのファイルを用意します。
+
+
 　・webapp はWebアプリの公開フォルダになる部分です。JSPやHTMLファイルなどを配置しましょう。
-　　
+
 　　　また、「WEB-INF」フォルダを用意し、その中に「web.xml」も配置しておきましょう
 
 　・javaフォルダにサーブレットなどのファイルを用意する
