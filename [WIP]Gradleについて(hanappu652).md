@@ -89,9 +89,9 @@ apply plugin: 'war'
 apply plugin: 'gretty'
 ```
 　
-　war は warファイル作成のためのプラグイン (./gradlew war)
+war は warファイル作成のためのプラグイン (./gradlew war)
 
-　getty はJettyを利用するために必要になる。 (./gradlew run) によってJettyが起動し、アプリにアクセスが可能になる
+getty はJettyを利用するために必要になる。 (./gradlew run) によってJettyが起動し、アプリにアクセスが可能になる
 
 
 #### 参照
