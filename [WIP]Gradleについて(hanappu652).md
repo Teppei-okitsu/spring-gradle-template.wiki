@@ -69,7 +69,7 @@ $ tree
 #### 実際のコマンド (cleanとbuildとrunというタスクを実行したい場合)
 ``$ ./gradlew clean build run``
 
-# 余談warを作るには？
+# 余談 (warを作るには？)
 
 　先程の ./gradlew initで作られた雛形に「resource」「webapp」「java」などのフォルダ、「Javaのソースコード」「JSPファイル」などのファイルを用意します。
 　
@@ -79,7 +79,7 @@ $ tree
 
 　・javaフォルダにサーブレットなどのファイルを用意する
 
-　build.gradleに使用プラグイン(warやgetty)を記載する
+　　　build.gradleに使用プラグイン(warやgetty)を記載する
 
 ```
 apply plugin: 'java'
@@ -88,11 +88,10 @@ apply plugin: 'war'
 
 apply plugin: 'gretty'
 ```
-　
+
 war は warファイル作成のためのプラグイン (./gradlew war)
 
 getty はJettyを利用するために必要になる。 (./gradlew run) によってJettyが起動し、アプリにアクセスが可能になる
-
 
 #### 参照
 
