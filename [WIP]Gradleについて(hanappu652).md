@@ -2,7 +2,7 @@
 　「Gradleとは」という入門的な部分から、本リポジトリのbuild gradleに書かれている内容をまとめていく
 
 
-# そもそもGradleとは(https://qiita.com/hatimiti/items/a127311d739c9d3e0045)
+# そもそもGradleとは
 　ズバリ、プログラムをビルドするために利用します
 
 
@@ -88,3 +88,13 @@ $ tree
 　war は warファイル作成のためのプラグイン (./gradlew war)
 
 　getty はJettyを利用するために必要になる。 (./gradlew run) によってJettyが起動し、アプリにアクセスが可能になる
+
+
+#### 参照
+・Gradleの読み書き入門 (https://qiita.com/hatimiti/items/a127311d739c9d3e0045)
+　
+　→ Gradleの初歩的な知識や、Groovyの書き方まで書いてある　
+
+・GradleでのWebアプリケーションの開発(https://www.tuyano.com/index3?id=5734183724908544)
+
+　→ Gradleのことは何となくわかったけど、じゃあどうやってアプリ作るんよって触りの部分を説明してくれている
