@@ -70,6 +70,7 @@ $ tree
 ``$ ./gradlew clean build run``
 
 #### 余談warを作るには？(https://www.tuyano.com/index3?id=5734183724908544)
+
 　先程の ./gradlew initで作られた雛形に「resource」「webapp」「java」などのフォルダ、「Javaのソースコード」「JSPファイル」などのファイルを用意します。
 　
 　・webapp はWebアプリの公開フォルダになる部分です。JSPやHTMLファイルなどを配置しましょう。
@@ -91,6 +92,7 @@ $ tree
 
 
 #### 参照
+
 ・Gradleの読み書き入門 (https://qiita.com/hatimiti/items/a127311d739c9d3e0045)
 　
 　→ Gradleの初歩的な知識や、Groovyの書き方まで書いてある　
